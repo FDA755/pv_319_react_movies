@@ -1,14 +1,14 @@
 {
   "files": {
-    "main.css": "/pv_319_react_movies/static/css/main.c87c8867.css",
-    "main.js": "/pv_319_react_movies/static/js/main.c1bc30a5.js",
+    "main.css": "/pv_319_react_movies/static/css/main.17d4b8ef.css",
+    "main.js": "/pv_319_react_movies/static/js/main.d22dd9d1.js",
     "static/media/logo.svg": "/pv_319_react_movies/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
     "index.html": "/pv_319_react_movies/index.html",
-    "main.c87c8867.css.map": "/pv_319_react_movies/static/css/main.c87c8867.css.map",
-    "main.c1bc30a5.js.map": "/pv_319_react_movies/static/js/main.c1bc30a5.js.map"
+    "main.17d4b8ef.css.map": "/pv_319_react_movies/static/css/main.17d4b8ef.css.map",
+    "main.d22dd9d1.js.map": "/pv_319_react_movies/static/js/main.d22dd9d1.js.map"
   },
   "entrypoints": [
-    "static/css/main.c87c8867.css",
-    "static/js/main.c1bc30a5.js"
+    "static/css/main.17d4b8ef.css",
+    "static/js/main.d22dd9d1.js"
   ]
 }
